@@ -158,7 +158,7 @@ Streamlit	Interactive web interface
 LangChain	LLM orchestration
 LangGraph	Agent workflow ecosystem
 Groq	LLM inference
-Llama 3.3 70B	Research and reasoning model
+GPT-OSS 120B	Research and reasoning model
 Tavily	Web search
 BeautifulSoup4	Web scraping
 Requests	HTTP requests

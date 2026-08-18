@@ -9,7 +9,7 @@ load_dotenv()
 
 
 llm = init_chat_model(
-    "groq:llama-3.3-70b-versatile",
+    "groq:openai/gpt-oss-120b",
     temperature=0.2,
     max_tokens=1000
 )
